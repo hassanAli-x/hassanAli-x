@@ -117,7 +117,7 @@
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hassanAli-x&bg_color=4B1015&color=F7B37C&line=1AD4FF&point=F7B37C&area=true&area_color=6E1922&border_color=F7B37C&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
+  <img src="./assets/activity-graph.svg" width="100%" alt="Hassan Ali's Contribution Activity Graph" />
 </p>
 
 <a href="mailto:hassanalics.x@gmail.com">
