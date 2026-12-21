@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="100%" role="img" aria-label="Hassan Ali — Got an idea? Let's build something impactful.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 106" width="100%" role="img" aria-label="Hassan Ali — Got an idea? Let's build something impactful.">
   <defs>
     <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#23080B"/>
-      <stop offset="50%" stop-color="#4B1015"/>
-      <stop offset="100%" stop-color="#23080B"/>
+      <stop offset="0%" stop-color="#3A0B10"/>
+      <stop offset="50%" stop-color="#5E141C"/>
+      <stop offset="100%" stop-color="#3A0B10"/>
     </linearGradient>
     <style>
       .serif { font-family: Georgia, 'Times New Roman', serif; }
@@ -16,18 +16,15 @@
     </style>
   </defs>
 
-  <rect x="2" y="3" width="1196" height="98" rx="16" fill="url(#fbg)" stroke="#F7B37C" stroke-opacity="0.4" stroke-width="1.4"/>
+  <rect x="2" y="3" width="1196" height="100" rx="16" fill="url(#fbg)" stroke="#F7B37C" stroke-opacity="0.55" stroke-width="1.5"/>
 
-  <!-- Left brand -->
-  <rect x="34" y="34" width="34" height="34" rx="8" fill="#F7B37C"/>
-  <text x="51" y="57" text-anchor="middle" class="serif" font-size="16" font-weight="800" fill="#4B1015">HA</text>
-  <text x="80" y="59" class="serif" font-size="24" font-weight="800" fill="#FFFFFF">Hassan<tspan fill="#1AD4FF">.</tspan></text>
+  <rect x="34" y="35" width="34" height="34" rx="8" fill="#F7B37C"/>
+  <text x="51" y="58" text-anchor="middle" class="serif" font-size="16" font-weight="800" fill="#4B1015">HA</text>
+  <text x="80" y="60" class="serif" font-size="24" font-weight="800" fill="#FFFFFF">Hassan<tspan fill="#1AD4FF">.</tspan></text>
 
-  <!-- Center CTA text -->
-  <text x="600" y="45" text-anchor="middle" class="serif" font-size="22" font-weight="800" fill="#F7B37C">Got an idea? Let's build something impactful.</text>
-  <text x="600" y="71" text-anchor="middle" class="sans" font-size="13" font-weight="500" fill="#FFF0E6" fill-opacity="0.82">Open to Junior SWE · Full-Stack Developer · AI/Software Engineering roles &amp; collaborations</text>
+  <text x="600" y="46" text-anchor="middle" class="serif" font-size="22" font-weight="800" fill="#F7B37C">Got an idea? Let's build something impactful.</text>
+  <text x="600" y="72" text-anchor="middle" class="sans" font-size="13" font-weight="500" fill="#FFF0E6" fill-opacity="0.9">Open to Junior SWE · Full-Stack Developer · AI/Software Engineering roles &amp; collaborations</text>
 
-  <!-- Right status -->
-  <circle cx="1014" cy="52" r="4.5" fill="#1AD4FF" class="dot"/>
-  <text x="1028" y="56.5" class="sans" font-size="12.5" font-weight="700" fill="#FFFFFF">Lahore, Pakistan</text>
+  <circle cx="1014" cy="53" r="4.5" fill="#1AD4FF" class="dot"/>
+  <text x="1028" y="57.5" class="sans" font-size="12.5" font-weight="700" fill="#FFFFFF">Lahore, Pakistan</text>
 </svg>
