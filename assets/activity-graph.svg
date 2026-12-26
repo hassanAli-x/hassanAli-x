@@ -49,42 +49,42 @@
   <line x1="74.0" y1="104.0" x2="1158.0" y2="104.0" stroke="#F7B37C" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4,5"/>
   <text x="60.0" y="108.0" text-anchor="end" class="sans" font-size="11.5" font-weight="600" fill="#F7B37C" fill-opacity="0.78">8</text>
   <line x1="74.0" y1="266.0" x2="74.0" y2="271.0" stroke="#F7B37C" stroke-opacity="0.4" stroke-width="1"/>
-  <text x="74.0" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Nov 25</text>
+  <text x="74.0" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Nov 26</text>
   <line x1="254.7" y1="266.0" x2="254.7" y2="271.0" stroke="#F7B37C" stroke-opacity="0.4" stroke-width="1"/>
-  <text x="254.7" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Nov 30</text>
+  <text x="254.7" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Dec 1</text>
   <line x1="435.3" y1="266.0" x2="435.3" y2="271.0" stroke="#F7B37C" stroke-opacity="0.4" stroke-width="1"/>
-  <text x="435.3" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Dec 5</text>
+  <text x="435.3" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Dec 6</text>
   <line x1="616.0" y1="266.0" x2="616.0" y2="271.0" stroke="#F7B37C" stroke-opacity="0.4" stroke-width="1"/>
-  <text x="616.0" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Dec 10</text>
+  <text x="616.0" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Dec 11</text>
   <line x1="796.7" y1="266.0" x2="796.7" y2="271.0" stroke="#F7B37C" stroke-opacity="0.4" stroke-width="1"/>
-  <text x="796.7" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Dec 15</text>
+  <text x="796.7" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Dec 16</text>
   <line x1="977.3" y1="266.0" x2="977.3" y2="271.0" stroke="#F7B37C" stroke-opacity="0.4" stroke-width="1"/>
-  <text x="977.3" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Dec 20</text>
+  <text x="977.3" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Dec 21</text>
   <line x1="1158.0" y1="266.0" x2="1158.0" y2="271.0" stroke="#F7B37C" stroke-opacity="0.4" stroke-width="1"/>
-  <text x="1158.0" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Dec 25</text>
+  <text x="1158.0" y="287.0" text-anchor="middle" class="sans" font-size="11.5" font-weight="600" fill="#FFF0E6" fill-opacity="0.8">Dec 26</text>
 
   <!-- Area Fill & Cyan Curve -->
-  <path d="M 74.00 266.00 C 80.02 266.00, 98.09 266.00, 110.13 266.00 C 122.18 266.00, 134.22 266.00, 146.27 266.00 C 158.31 266.00, 170.36 266.00, 182.40 266.00 C 194.44 249.12, 206.49 168.12, 218.53 164.75 C 230.58 164.75, 242.62 228.88, 254.67 245.75 C 266.71 262.62, 278.76 262.62, 290.80 266.00 C 302.84 266.00, 314.89 266.00, 326.93 266.00 C 338.98 266.00, 351.02 266.00, 363.07 266.00 C 375.11 266.00, 387.16 266.00, 399.20 266.00 C 411.24 242.38, 423.29 124.25, 435.33 124.25 C 447.38 124.25, 459.42 242.38, 471.47 266.00 C 483.51 266.00, 495.56 266.00, 507.60 266.00 C 519.64 266.00, 531.69 266.00, 543.73 266.00 C 555.78 266.00, 567.82 266.00, 579.87 266.00 C 591.91 266.00, 603.96 266.00, 616.00 266.00 C 628.04 266.00, 640.09 266.00, 652.13 266.00 C 664.18 266.00, 676.22 266.00, 688.27 266.00 C 700.31 266.00, 712.36 266.00, 724.40 266.00 C 736.44 266.00, 748.49 266.00, 760.53 266.00 C 772.58 266.00, 784.62 266.00, 796.67 266.00 C 808.71 266.00, 820.76 266.00, 832.80 266.00 C 844.84 255.88, 856.89 205.25, 868.93 205.25 C 880.98 205.25, 893.02 255.88, 905.07 266.00 C 917.11 266.00, 929.16 266.00, 941.20 266.00 C 953.24 266.00, 965.29 266.00, 977.33 266.00 C 989.38 249.12, 1001.42 174.88, 1013.47 164.75 C 1025.51 164.75, 1037.56 191.75, 1049.60 205.25 C 1061.64 218.75, 1073.69 235.62, 1085.73 245.75 C 1097.78 255.88, 1109.82 262.62, 1121.87 266.00 C 1133.91 266.00, 1151.98 266.00, 1158.00 266.00 L 1158.00 266.00 L 74.00 266.00 Z" fill="url(#areaGrad)"/>
-  <path d="M 74.00 266.00 C 80.02 266.00, 98.09 266.00, 110.13 266.00 C 122.18 266.00, 134.22 266.00, 146.27 266.00 C 158.31 266.00, 170.36 266.00, 182.40 266.00 C 194.44 249.12, 206.49 168.12, 218.53 164.75 C 230.58 164.75, 242.62 228.88, 254.67 245.75 C 266.71 262.62, 278.76 262.62, 290.80 266.00 C 302.84 266.00, 314.89 266.00, 326.93 266.00 C 338.98 266.00, 351.02 266.00, 363.07 266.00 C 375.11 266.00, 387.16 266.00, 399.20 266.00 C 411.24 242.38, 423.29 124.25, 435.33 124.25 C 447.38 124.25, 459.42 242.38, 471.47 266.00 C 483.51 266.00, 495.56 266.00, 507.60 266.00 C 519.64 266.00, 531.69 266.00, 543.73 266.00 C 555.78 266.00, 567.82 266.00, 579.87 266.00 C 591.91 266.00, 603.96 266.00, 616.00 266.00 C 628.04 266.00, 640.09 266.00, 652.13 266.00 C 664.18 266.00, 676.22 266.00, 688.27 266.00 C 700.31 266.00, 712.36 266.00, 724.40 266.00 C 736.44 266.00, 748.49 266.00, 760.53 266.00 C 772.58 266.00, 784.62 266.00, 796.67 266.00 C 808.71 266.00, 820.76 266.00, 832.80 266.00 C 844.84 255.88, 856.89 205.25, 868.93 205.25 C 880.98 205.25, 893.02 255.88, 905.07 266.00 C 917.11 266.00, 929.16 266.00, 941.20 266.00 C 953.24 266.00, 965.29 266.00, 977.33 266.00 C 989.38 249.12, 1001.42 174.88, 1013.47 164.75 C 1025.51 164.75, 1037.56 191.75, 1049.60 205.25 C 1061.64 218.75, 1073.69 235.62, 1085.73 245.75 C 1097.78 255.88, 1109.82 262.62, 1121.87 266.00 C 1133.91 266.00, 1151.98 266.00, 1158.00 266.00" fill="none" stroke="#1AD4FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 74.00 266.00 C 80.02 266.00, 98.09 266.00, 110.13 266.00 C 122.18 266.00, 134.22 266.00, 146.27 266.00 C 158.31 249.12, 170.36 168.12, 182.40 164.75 C 194.44 164.75, 206.49 228.88, 218.53 245.75 C 230.58 262.62, 242.62 262.62, 254.67 266.00 C 266.71 266.00, 278.76 266.00, 290.80 266.00 C 302.84 266.00, 314.89 266.00, 326.93 266.00 C 338.98 266.00, 351.02 266.00, 363.07 266.00 C 375.11 242.38, 387.16 124.25, 399.20 124.25 C 411.24 124.25, 423.29 242.38, 435.33 266.00 C 447.38 266.00, 459.42 266.00, 471.47 266.00 C 483.51 266.00, 495.56 266.00, 507.60 266.00 C 519.64 266.00, 531.69 266.00, 543.73 266.00 C 555.78 266.00, 567.82 266.00, 579.87 266.00 C 591.91 266.00, 603.96 266.00, 616.00 266.00 C 628.04 266.00, 640.09 266.00, 652.13 266.00 C 664.18 266.00, 676.22 266.00, 688.27 266.00 C 700.31 266.00, 712.36 266.00, 724.40 266.00 C 736.44 266.00, 748.49 266.00, 760.53 266.00 C 772.58 266.00, 784.62 266.00, 796.67 266.00 C 808.71 255.88, 820.76 205.25, 832.80 205.25 C 844.84 205.25, 856.89 255.88, 868.93 266.00 C 880.98 266.00, 893.02 266.00, 905.07 266.00 C 917.11 266.00, 929.16 266.00, 941.20 266.00 C 953.24 249.12, 965.29 174.88, 977.33 164.75 C 989.38 164.75, 1001.42 191.75, 1013.47 205.25 C 1025.51 218.75, 1037.56 235.62, 1049.60 245.75 C 1061.64 255.88, 1073.69 262.62, 1085.73 266.00 C 1097.78 266.00, 1109.82 266.00, 1121.87 266.00 C 1133.91 266.00, 1151.98 266.00, 1158.00 266.00 L 1158.00 266.00 L 74.00 266.00 Z" fill="url(#areaGrad)"/>
+  <path d="M 74.00 266.00 C 80.02 266.00, 98.09 266.00, 110.13 266.00 C 122.18 266.00, 134.22 266.00, 146.27 266.00 C 158.31 249.12, 170.36 168.12, 182.40 164.75 C 194.44 164.75, 206.49 228.88, 218.53 245.75 C 230.58 262.62, 242.62 262.62, 254.67 266.00 C 266.71 266.00, 278.76 266.00, 290.80 266.00 C 302.84 266.00, 314.89 266.00, 326.93 266.00 C 338.98 266.00, 351.02 266.00, 363.07 266.00 C 375.11 242.38, 387.16 124.25, 399.20 124.25 C 411.24 124.25, 423.29 242.38, 435.33 266.00 C 447.38 266.00, 459.42 266.00, 471.47 266.00 C 483.51 266.00, 495.56 266.00, 507.60 266.00 C 519.64 266.00, 531.69 266.00, 543.73 266.00 C 555.78 266.00, 567.82 266.00, 579.87 266.00 C 591.91 266.00, 603.96 266.00, 616.00 266.00 C 628.04 266.00, 640.09 266.00, 652.13 266.00 C 664.18 266.00, 676.22 266.00, 688.27 266.00 C 700.31 266.00, 712.36 266.00, 724.40 266.00 C 736.44 266.00, 748.49 266.00, 760.53 266.00 C 772.58 266.00, 784.62 266.00, 796.67 266.00 C 808.71 255.88, 820.76 205.25, 832.80 205.25 C 844.84 205.25, 856.89 255.88, 868.93 266.00 C 880.98 266.00, 893.02 266.00, 905.07 266.00 C 917.11 266.00, 929.16 266.00, 941.20 266.00 C 953.24 249.12, 965.29 174.88, 977.33 164.75 C 989.38 164.75, 1001.42 191.75, 1013.47 205.25 C 1025.51 218.75, 1037.56 235.62, 1049.60 245.75 C 1061.64 255.88, 1073.69 262.62, 1085.73 266.00 C 1097.78 266.00, 1109.82 266.00, 1121.87 266.00 C 1133.91 266.00, 1151.98 266.00, 1158.00 266.00" fill="none" stroke="#1AD4FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Data Points -->
   <circle cx="74.00" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="110.13" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="146.27" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
-  <circle cx="182.40" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
-  <circle cx="218.53" cy="164.75" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
-  <circle cx="218.53" cy="164.75" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
-  <text x="218.53" y="153.75" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">5</text>
-  <circle cx="254.67" cy="245.75" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
-  <circle cx="254.67" cy="245.75" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
-  <text x="254.67" y="234.75" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">1</text>
+  <circle cx="182.40" cy="164.75" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
+  <circle cx="182.40" cy="164.75" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
+  <text x="182.40" y="153.75" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">5</text>
+  <circle cx="218.53" cy="245.75" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
+  <circle cx="218.53" cy="245.75" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
+  <text x="218.53" y="234.75" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">1</text>
+  <circle cx="254.67" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="290.80" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="326.93" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="363.07" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
-  <circle cx="399.20" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
-  <circle cx="435.33" cy="124.25" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
-  <circle cx="435.33" cy="124.25" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
-  <text x="435.33" y="113.25" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">7</text>
+  <circle cx="399.20" cy="124.25" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
+  <circle cx="399.20" cy="124.25" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
+  <text x="399.20" y="113.25" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">7</text>
+  <circle cx="435.33" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="471.47" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="507.60" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="543.73" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
@@ -95,26 +95,26 @@
   <circle cx="724.40" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="760.53" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="796.67" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
-  <circle cx="832.80" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
-  <circle cx="868.93" cy="205.25" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
-  <circle cx="868.93" cy="205.25" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
-  <text x="868.93" y="194.25" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">3</text>
+  <circle cx="832.80" cy="205.25" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
+  <circle cx="832.80" cy="205.25" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
+  <text x="832.80" y="194.25" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">3</text>
+  <circle cx="868.93" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="905.07" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="941.20" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
-  <circle cx="977.33" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
-  <circle cx="1013.47" cy="164.75" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
-  <circle cx="1013.47" cy="164.75" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
-  <text x="1013.47" y="153.75" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">5</text>
-  <circle cx="1049.60" cy="205.25" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
-  <circle cx="1049.60" cy="205.25" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
-  <text x="1049.60" y="194.25" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">3</text>
-  <circle cx="1085.73" cy="245.75" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
-  <circle cx="1085.73" cy="245.75" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
-  <text x="1085.73" y="234.75" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">1</text>
+  <circle cx="977.33" cy="164.75" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
+  <circle cx="977.33" cy="164.75" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
+  <text x="977.33" y="153.75" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">5</text>
+  <circle cx="1013.47" cy="205.25" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
+  <circle cx="1013.47" cy="205.25" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
+  <text x="1013.47" y="194.25" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">3</text>
+  <circle cx="1049.60" cy="245.75" r="8" fill="#1AD4FF" fill-opacity="0.18"/>
+  <circle cx="1049.60" cy="245.75" r="4.5" fill="#F7B37C" stroke="#23080B" stroke-width="1.6"/>
+  <text x="1049.60" y="234.75" text-anchor="middle" class="sans" font-size="11.5" font-weight="800" fill="#FFFFFF">1</text>
+  <circle cx="1085.73" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="1121.87" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
   <circle cx="1158.00" cy="266.00" r="2.2" fill="#1AD4FF" fill-opacity="0.45"/>
 
   <!-- Subtle Footer Caption -->
   <text x="32" y="314" class="sans" font-size="11" font-weight="600" fill="#FFF0E6" fill-opacity="0.62">@hassanAli-x · Live GitHub Contributions</text>
-  <text x="1168" y="314" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#F7B37C" fill-opacity="0.78">Updated 2026-12-25</text>
+  <text x="1168" y="314" text-anchor="end" class="sans" font-size="11" font-weight="600" fill="#F7B37C" fill-opacity="0.78">Updated 2026-12-26</text>
 </svg>
